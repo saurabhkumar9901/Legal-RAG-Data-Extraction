@@ -1,0 +1,43 @@
+{
+  "BENCH": "Single Bench",
+  "COURT": "MADURAI BENCH OF MADRAS HIGH COURT",
+  "JUDGE": [
+    "K Venkataraman"
+  ],
+  "PETITIONER": [
+    "P Alagarsamy"
+  ],
+  "RESPONDENT": [
+    "The Deputy Director of Fisheries, (Regional) Madurai",
+    "The Assistant Director of Fisheries, (Inland Fisheries), Dindigul"
+  ],
+  "PRECEDENTS": [
+    {
+      "citation": "(2007) 6 MLJ 1819",
+      "case_no": null,
+      "case_name": "C.Somasundaram v. District Forest Officer, Coimbatore Division, Coimbatore-18 and another",
+      "cites_paragraph": "6. This Court, in C.Somasundaram v. District Forest Officer, Coimbatore Division, Coimbatore-18 and another reported in (2007) 6 MLJ 1819 has referred to a judgment of the Hon'ble Supreme Court in State of U.P. v. Gobardhan Lal reported in AIR 2004 SC 2165 and the same is usefully extracted hereunder:\n\n[...] 7.It is too late in the day for any government servant to contend that once appointed or posted in a particular place or position, he should continue in such place or position as long as he desires. Transfer of an employee is not only an incident inherent in the terms of appointment but also implicit as an essential condition of service in the absence of any specific indication to the contra, in the law governing or conditions of service. Unless the order of transfer is should to be an outcome of a mala fide exercise of power or violative of any statutory provision (an Act or Rule) or passed by an authority not competent to do so, an order of transfer cannot lightly be interfered with as a matter of course or routine for any or every type of grievance sought to be made. Even administrative guidelines for regulating transfers or containing transfer policies at best may afford an opportunity to the officer or servant concerned to approach their higher authorities for redress but cannot have the consequence of depriving or denying the competent authority to transfer a particular officer/servant to any place in public interest and as is found necessitated by exigencies of service as long as the official status is not affected adversely and there is no infraction of any career prospects such as seniority, scale of pay and secured emoluments This Court made even in transgression of administrative guidelines cannot also be interfered with, as they do not confer any legally enforceable rights, unless, as noticed supra, shown to be vitiated by mala fides or is made in violation of any statutory provision."
+    },
+    {
+      "citation": "AIR 2004 SC 2165",
+      "case_no": "2004 11 SCC 402",
+      "case_name": "State of U.P. v. Gobardhan Lal",
+      "cites_paragraph": "6. This Court, in C.Somasundaram v. District Forest Officer, Coimbatore Division, Coimbatore-18 and another reported in (2007) 6 MLJ 1819 has referred to a judgment of the Hon'ble Supreme Court in State of U.P. v. Gobardhan Lal reported in AIR 2004 SC 2165 and the same is usefully extracted hereunder: \n\n\u201c18.It is also useful to refer to the\ndecision of the Honourable Apex Court in State of\nU.P. v. Gobardhan Lal AIR 2004 SC 2165: (2004) 11\nSCC 402:2004-III-LLJ-749 wherein it has been held as\nfollows at p.752 of LLJ:\n\n\u201c7.It is too late in the day for any\ngovernment servant to contend that once appointed or\nposted in a particular place or position, he should\ncontinue in such place or position as long as he\ndesires. Transfer of an employee is not only an\nincident inherent in the terms of appointment but\nalso implicit as an essential condition of service\nin the absence of any specific indication to the\nessential condition of service in the absence of any\nspecific indication to the contra, in the law\ngoverning or conditions of service. Unless the\norder of transfer is should to be an outcome of a\nmala fide exercise of power or violative of any\nstatutory provision (an Act or Rule) or passed by an\nauthority not competent to do so, an order of\ntransfer cannot lightly be interfered with as a\nmatter of course or routine for any or every type of\ngrievance sought to be made. Even administrative\nguidelines for regulating transfers or containing\ntransfer policies at best may afford an opportunity\nto the officer or servant concerned to approach\ntheir higher authorities for redress but cannot have\nthe consequence of depriving or denying the\ncompetent authority to transfer a particular\nofficer/servant to any place in public interest and\nas is found necessitated by exigencies of service as\nlong as the official status is not affected\nadversely and there is no infraction of any career\nprospects such as seniority, scale of pay and\nsecured emoluments. This Court made even in\ntransgression of administrative guidelines cannot\nalso be interfered with, as they do not confer any\nlegally enforceable rights, unless, as noticed\nsupra, shown to be vitiated by mala fides or is made\nin violation of any statutory provision.\u201d"
+    }
+  ],
+  "LAWYER_PETITIONER": [
+    "H Arumugam"
+  ],
+  "LAWYER_RESPONDENT": [
+    "B Pugalendhi"
+  ],
+  "NEUTRAL_CITATION": null,
+  "CASE_NUMBER": [
+    "Writ Petition (MD) No.6406 of 2011"
+  ],
+  "DOCUMENT_TYPE": "JUDGMENT",
+  "JUDGEMENT_DATE": "24-06-2011",
+  "ACTS": null,
+  "SUMMARY": "The petitioner sought a Writ of Certiorari to quash an order of transfer issued by the first respondent. The core legal question was whether the transfer order was legally sustainable in the absence of allegations of malafide, lack of jurisdiction, or violation of statutory rules. The court held that transfer is an incident of service and, in the absence of the aforementioned grounds, it would not interfere with the administrative decision.",
+  "RESULT": "Dismissed"
+}

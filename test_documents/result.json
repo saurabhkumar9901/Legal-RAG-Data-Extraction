@@ -1,0 +1,314 @@
+{
+  "BENCH": "Principal Bench",
+  "COURT": "Armed Forces Tribunal, Principal Bench, New Delhi",
+  "JUDGE": [
+    "Rajendra Menon",
+    "P. M. Hariz"
+  ],
+  "PETITIONER": [
+    "Suvalakhmi Borgohain and Ors.",
+    "Babita Puniya",
+    "Nitisha",
+    "Tarun",
+    "Amit Kumar Sharma",
+    "P.U. Joshi",
+    "Taivir Singh Sodhi",
+    "Ravi Khandelwal",
+    "Gaurav Negi",
+    "Mandeep Singh",
+    "Amar Narwat",
+    "S.L. Chhabra",
+    "Dev Dutt",
+    "PK Nair",
+    "PS Shekahawat",
+    "CR Dalal",
+    "K D Gupta",
+    "Dwarka Prasad",
+    "K Jagdeesan",
+    "Samar Singh",
+    "R S Dass",
+    "Rajendra Singh Kadyan",
+    "SK Goel",
+    "KC Shukla",
+    "Tayaba",
+    "Sandhya Yadav",
+    "Annie Nagaraja",
+    "Rakesh Sinha",
+    "Archita Pandit",
+    "Sunil Kumar MV",
+    "Rohit Gopal Jathan",
+    "Arjun RJ",
+    "Alok Shamrao Gaikwad",
+    "Ravinder Kaur",
+    "Avantika Sharma"
+  ],
+  "RESPONDENT": [
+    "Union of India and Ors.",
+    "Accountant General Ahmedabad",
+    "State of Jammu and Kashmir",
+    "DDA"
+  ],
+  "PRECEDENTS": [
+    {
+      "citation": "2021 SCC OnLine Del 3700",
+      "case_no": null,
+      "case_name": "Wg Cdr Ravi Khandelwal Vs. Union Of India And Ors",
+      "cites_paragraph": "162. Our examination of the case and our conclusions are fortified by various judgements of the AFT, High Courts and the Apex Court. It is an established norm that no officer can claim grant of PC/promotion to a higher rank as a matter of right, as they are only entitled to the right of a fair consideration for the grant of PC/ promotion. The Hon'ble Delhi High Court in the case of Wg Cdr Ravi Khandelwal Vs. UoI & Ors (2021 SCC On Line Del 3700) held the following:\n\n[...] No SsC officer can claim permanent commission as a matter of right. They only have a right to be considered as per extant rules. The respondents have acted in terms of the extant Rules and Policies framed for grant of permanent commission and the respondents."
+    },
+    {
+      "citation": "2012 SCC OnLine Del 741",
+      "case_no": "WP(C) No.774/2012",
+      "case_name": "Major Gaurav Negi Vs. YoI & Ors",
+      "cites_paragraph": "163. The judicial review of a policy is restricted to the extent of ensuring uniform application, and thus it's not for the Court to dwell into whether a policy is correct or that it ought to be different from what it is. The Hon'ble Delhi High Court in their judgement dated 07.02.2012 in the case of Major Gaurav Negi Vs. UoI & Ors (2012 SCC OnLine Del 741) held the following:\n\nThe petitioner himself in his representation dated 13th January, 2012 has contended that the Ms Policy towards Short Service Commissioned Officers in this regard is apparently discriminatory and in the opinion of the petitioner, needs to be reviewed. However it is well settled that the Courts, in exercise of its jurisdiction, does not transgress into the field of policy decisions. It is neither within the domain of the Courts, nor is it the scope of judicial review to embark upon an enquiry as to whether a particular public policy is wise or whether better public policy can be evolved, nor can the Court struck down a policy at the behest of a petitioner merely because it has been urged that a certain public policy would have been fairer or wiser or more logical."
+    },
+    {
+      "citation": "2023 (5) SCC 688",
+      "case_no": null,
+      "case_name": "Wg Cdr Tayaba and Ors. Vs. Union of India",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1993 (1) SCC 17",
+      "case_no": null,
+      "case_name": "Indian Airlines Corporation Vs. Capt KC Shukla & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2007 (14) SCC 641",
+      "case_no": null,
+      "case_name": "Union of India & Ors Vs. SK Goel",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2000 (6) SCC 698",
+      "case_no": null,
+      "case_name": "Union of India & Others Vs. Lt Gen Rajendra Singh Kadyan",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1986 (Supp) SCC 617",
+      "case_no": null,
+      "case_name": "R S Dass Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1996 (10) SCC 555",
+      "case_no": null,
+      "case_name": "Union of India & Ors Vs. Samar Singh & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1989 Supp (1) SCC 416",
+      "case_no": null,
+      "case_name": "Lt Col K D Gupta Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2003 (6) SCC 535",
+      "case_no": null,
+      "case_name": "Dwarka Prasad & Ors Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1990 (2) SCC 228",
+      "case_no": null,
+      "case_name": "K Jagdeesan Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "OA 905/2015",
+      "case_name": "Brig Mandeep Singh Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "TA No.160/2009",
+      "case_name": "Col Amar Narwat Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "1993 Supp (4) SCC 441",
+      "case_no": null,
+      "case_name": "Air Vice Marshal S.L, Chhabra, VSM Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2008 (8) SCC 725",
+      "case_no": null,
+      "case_name": "Dev Dutt Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": null,
+      "case_name": "Col PK Nair Vs. Union of India & others",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "OA No.18/2010",
+      "case_name": "Lt Col PS Shekahawat Vs. Union of India & others",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "OA No.644/2010",
+      "case_name": "Col CR Dalal Vs. Union of India & others",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "(2009) 1 SCC 180",
+      "case_no": null,
+      "case_name": "Sethi Auto Service Station Vs. DDA",
+      "cites_paragraph": "stricted disclosure of file \"Notings\" as they often contain sensitive information, deliberations, or deliberative processes that are protected by legal principles and policies. The Hon'ble Apex in the case of Sethi Auto Service Station Vs. DDA, dated 17.10.2008 reported in [(2009) 1 SCC 180] held that \"File Noting\" is integral part and not meant for the outside exposure. The extracted para from the judgement is as follows:\n\n[...] 14. It is trite to state that notings in a departmental file do not have the sanction of law to be an effective order. A noting by an officer is an expression of his viewpoint on the subject. It is 'no more than an opinion by an officer for internal use and consideration of the other officials of the department and for the benefit of the final decision-making authority. Needless to add that internal notings are not meant for outside exposure. Notings in the file culminate into an executable order, affecting the rights of the parties, only when it reaches the final decision-making authority in the department, gets his approval and the final order is communicated to the person concerned."
+    },
+    {
+      "citation": "(1991) 3 SCC 38",
+      "case_no": null,
+      "case_name": "Union of India Vs. E.G. Nambudiri",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "CA No.841-843 of 2022",
+      "case_name": "Cdr Amit Kumar Sharma etc. Vs. Union of India & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "OA 432 of 2016",
+      "case_name": "Lt Cdr Tarun Vs. Union of India and Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "(2003) 2 SCC 632",
+      "case_no": null,
+      "case_name": "P.U. Joshi and Others Vs. Accountant General Ahmedabad and Others",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2023 INSC 1074",
+      "case_no": "C.A. No.14524/2015",
+      "case_name": "Union of India & Ors Vs. Air Commodore NK Sharma ADM/LGL",
+      "cites_paragraph": null
+    },
+    {
+      "citation": "2023 INSC 309",
+      "case_no": null,
+      "case_name": "Taivir Singh Sodhi and Others Vs. State of Jammu and Kashmir and Others",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "CA No.9367-9369/ 2011",
+      "case_name": "The Secretary, Ministry of Defence Vs. Babita Puniya & Ors",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "WP No.1597/2003",
+      "case_name": "Babita Puniya Vs. Union of India",
+      "cites_paragraph": null
+    },
+    {
+      "citation": null,
+      "case_no": "WP No.1109/2020",
+      "case_name": "Lt Col Nitisha Vs. Union of India",
+      "cites_paragraph": "7. In the meanwhile, Lt Col Nitisha filed WP No.1109/2020 in the Hon'ble Supreme Court challenging the criteria and modalities of conduct of the Special No 5 SB, issued vide Army HQ/MS Branch letter 01.08.2020. The Special No 5 SB was held from 14.09.2020 to 25.09.2020 and the results were promulgated on 19.11.2020. The Special No 5 SB considered a total of 615 women SSCOs for grant of PC. Of these, 422 were eligible for consideration, including 57 who were non-optees. Finally, of the 365 optees found eligible for consideration, 277 were granted PC. The summary is as given below:-\n\n[...] 10. Even though Lt Col Nitisha had filed WP No.1109/2020 challenging the criteria and conduct of the Special No 5 SB, the Hon'ble Supreme Court did not stay the conduct of the Special No 5 SB, held in Sep 2020. Nor did it stay the conduct of the regular No 5 SBs scheduled to commence in Dec 2020. Subsequently, the Hon'ble Supreme Court in its judgement dated 25.03.2021 in the case of Lt Col Nitisha & Ors Vs UoI & Ors WP(C) 1109/2020 observed certain infirmities in the conduct of the Special No 5 SB and directed certain modalities for a revised consideration of those SSCWOs who were not granted PC by the Special SB held in Sep 2020. This was followed by a series of reconsiderations and additional litigations by those who were still not granted PC. Finally, of the 615 who were eligible for PC consideration based on the judgement in the case of Babita Puniya, a total of 507 SSCWOs were granted PC, while 108 continued in service till pensionable service, after which they were released.\n\n[...] 25. He then drew our attention to MS Branch letter dated 01.08.2020 vide which the Gen Instr for the conduct of the Special No 5 SB was issued, elaborating the guidelines for submission of applications by WSESOs and SSCWOs for PC consideration. The counsel then elaborated on WP No.1109/2020 filed by Lt Col Nitisha on the grounds that the proposed conduct of Special No 5 SB had certain infirmities.\n\n[...] 26. The counsel then elaborated that while the Special No 5 SB had considered SSCWOs of SSC(W) 1, 2 and 3 Courses, the applicants here were from the SSC(W), 4, 5 and 6 Courses. The counsel then emphasized that the judgement in the case of Nitisha (supra) had categorically observed certain infirmities in the conduct of the Special No 5 SB and had laid down the modalities to be followed for considering SSCOs for grant of PC. The counsel then emphasised that since the case of Nitisha was sub judice when the first regular No 5 SB was held in Dec 2020, it was only appropriate that the respondents should have conducted the regular No 5 SBs after awaiting the judgement in the case of Nitisha (supra). He further added that resultantly, SSCOs of Sep 10 and Mar 11 batches were both considered for grant of PC prior to 25.03.2021, that is before the judgement in the case of Nitisha was promulgated. He further added that this had severely prejudiced the applicants' consideration for grant of PC.\n\n[...] 27. The counsel then took us through the judgement in the case of Nitisha (supra) and emphasised that the various issues discussed in the judgement of Nitisha and the directions issued by the Supreme Court were entirely relevant \n\n[...] 82. In the meanwhile, Lt Col Nitisha filed WP No.1109/2020 in the Hon'ble Supreme Court challenging the criteria and modalities of conduct of the Special No 5 SB, issued vide Army HQ/MS Branch letter 01.08.2020. However, the Special No 5 SB was held from 14.09.2020 to 25.09.2020 and the results were promulgated on 19.11.2020. The Special No 5 SB considered a total of 615 women SSCOs belonging to all the WSES courses and those from SSC(w) 1, 2 and 3 courses for grant of PC, and 277 were granted PC. These were the batches where the male SSCOs had already been considered by No 5 SB and had been granted PC/Extension.\n\n[...] 83. The Special No 5 SB was held specifically to consider all the SSCWOs who were affected and governed by the Hon'ble Supreme Court judgement in the case of Babita Puniya (supra). The Apex Court concluded that though the government had a policy, based on which it had conducted the Special No 5 SB, there were certain flaws and infirmities in the policy adopted. The case of Nitisha (supra) thus pertains to the execution of the judgement in the case of Babita Puniya (supra), in particular, to the directions in relation to the conduct of Special No 5 SB. The conclusion and directions are at Para 119 and 120 of the judgement, based on which, those of the 615 SSCWOs who were considered by the Special No 5 SB and were not granted PC\n\n[...] 178. In the meanwhile, Lt Col Nitisha filed WP No.1109/2020 in the Hon'ble Supreme Court challenging the criteria and modalities of conduct of the Special No 5 SB, issued vide Army HQ/MS Branch letter 01.08.2020. However, since the Apex Court did not stay the conduct of the Special No 5 SB, it was held from 14.09.2020 to 25.09.2020 and the results were promulgated on 19.11.2020. The Special No 5 SB considered 615 SSCWOs for grant of PC, of which 277 were initially granted PC.\n\n[...] 179. In adjudicating the case of Nitisha, the Hon'ble Supreme Court identified certain flaws and infirmities in the way the policy was adopted and issued necessary directions for reconsideration by the Special SB. Consequent to the judgement in the case of Nitisha (supra), those of the 615 SSCWOs who were considered by the Special No 5 SB and were not granted PC, were reconsidered and finally, of the 615 SSCWOs originally considered by the Special No 5 SB, a total of 507 were granted PC.\n\n[...] 181. All the applicants here are governed by the policy dated 27.07.2006 as women SSCOs in the Technical and Non in subsequent batches, and their male counterparts were yet to be considered for grant of PC unlike SSC(W)-1, 2 and 3. Thus, the applicants here do not fall under the purview for consideration by the Special No 5 SB held to consider those governed by the judgement in the case of Babita Puniya. The directions in the case of Nitisha, which examined the conduct of the Special Board, too P e e the SSCOs considered by the Special No 5 SB consequent to the judgement in the case of Babita Puniya.\n\n[...] 182. Thus, the implication of the Apex Court judgement in the case of Babita Puniya (supra) and Nitisha (supra) to the a r considered for grant of PC based on the current policies, and, therefore, the contention of the applicants here that they are required to be considered as per the criteria applied for the Special No 5 SB and as modified as per the directions in the case of Nitisha (supra) is misplaced. The applicants here are only entitled to be considered by the regular No 5 SBs along with their male counter parts based on a combined consideration and common merit list."
+    },
+    {
+      "citation": null,
+      "case_no": null,
+      "case_name": "Babita Puniya vs. Secretary, Ministry of Defence",
+      "cites_paragraph": "177.Thus,from 2020,SSCWOs of all Arms/Services in the IA became eligible for consideration and grant ofPC.Based on this judgement necessary sanctionwas issued byMoDand requisite Adm and Gen Instrs were issued by the Army HQ for the conduct of a Special No 5 SB to consider those SSCWOs who were now eligible for PC consideration based on the judgement in the case of Babita Puniya (supra). 615 SsCWOs were required to be considered by theSpecialNo5SB.\n\n[...] 173. The Delhi High Court judgement dated 17.03.2010 in the case of Babita Puniya (supra) held that women officers in the armed forces faced gender discrimination in. not being granted PC\n\n[...] 88.The Delhi HighCourt judgement dated 17.03.2010 in.essence highlighted the issue ofgender discrimination in the armedforces andstated thatSSCWOs of IAF andIAwhowerenot grantedPC but weregrantedextensionwereentitledtoPCatparwiththeirmale counterparts withallconsequentialbenefits,andcertainother benefitstothosewhohadsincebeenreleased.WhiletheIAF implemented the judgement, in the case of the IA, the UoI filed an appeal intheApex Court.Whilst theBabitaPuniyacasewas underconsiderationintheApexCourt,theArmyHQissuedapolicy letter dated 15.02.2019 sanctioning PC considerationfor all SSCWOs inallArms/Services.TheApexCourtexaminedthisatPara22ofits judgement dated 17.02.2020 in the case of Babita Puniya (supra) and at Para 69 took the policy on record and accepted it subject to certainconditions.Thecompletedirectionsat Para69are reproducedbelow:\n\n[...] 195. Theissueofgenderdiscrimination inthearmed forces of not granting PC to SSCWOs has been finally addressed through judicial intervention by the orders of Hon'ble Delhi High Courtand the Supreme Court in the case ofBabitaPuniya,Lt Cdr\n\n[...] Since consequent to the Delhi High Court judgement dated 17.03.2010 in the case of Babita Puniya (supra), UoI had appealed against the judgement, it was only after the Apex Court's interimorder dated 02.08.2010 that MoDvide letterdated04.10.2010ConsiderationforGrantofpermanent Commission to SSC Women Officers'issued the sanction for grant of PC to AEC and JAG officers in the Army.\n\n[...] The applicants here though not granted PC, cannot be permitted\u00b7tocontinue in'service as in the judgement.ofBabita Puniya (supra), as the direction in this judgement is not applicable"
+    },
+    {
+      "citation": null,
+      "case_no": null,
+      "case_name": "Cdr Amit Kumar Sharma v. Union of India",
+      "cites_paragraph": "159. Thus, in the light of the cases mentioned above, nondisclosure of certain documents and departmental/inter sealed cover documents. Instead, it highlights the distinct nature of these files and the specific restrictions imposed on their disclosure. In this case too, the CRs of all the 53 applicants and the No 5 SB Board proceedings for grant of PC have been examined. Based on the directions of Apex Court in their judgement in the case of Cdr Amit Kumar, this Tribunal during the hearing, vide its Order dated 19.01.2024 directed the respondents to provide the details of the overall marks scored by the applicants and the cut of marks.\n\n[...] 160. With respect to the issues of determining the vacancies, the manner of utilising them and the fairness of the selection system as referred to in Para 29 and 30 of the Apex Court Order in the case of Cdr Amit Kumar Sharma (supra), our considered opinion is as follows:"
+    },
+    {
+      "citation": "1999 SCC (L&S) 690",
+      "case_no": null,
+      "case_name": "Union of India v. Lt. Cdr. Annie Nagaraja",
+      "cites_paragraph": "The decision relied on behalf of the appellants in the case of All India Federation of Central Excise v. Union of India [(1997) 1 SCC 520 : 1997 SCC (L&S) 159] is of little assistance to the appellants case. In that case, this Court had considered the proposals made by the Department for refixation of quota to redress the grievance of the petitioners to some extent. In the other case between the same parties reported in All India Federation of Central Excise v. Union of India [(1999) 3 SCC 384 : 1999 SCC (L&S) 690] the Court could not be persuaded to issue any direction for alteration of the quota fixed. None of the two decisions therefore is helpful in supporting the contention advanced on behalf of the appellants."
+    },
+    {
+      "citation": null,
+      "case_no": null,
+      "case_name": "Nitisha vs. Union of India",
+      "cites_paragraph": "It is\u00b7the case of the applicants here that the directions of the Hon'ble Supreme Court in their judgement dated 25.03.2021 in the case of Nitisha (supra) are applicable to the applicants here also, astheinfirmitiesobservedintheconductoftheSpecialNo5SB were applicable in their cases too. Thus, it is their prayer that they tooshouldhavebeenconsideredbytheNo5 SB asper the guidelinessetoutinthejudgementdated25.03.2021inthecaseof Nitisha(supra).\n\n[...] The main contention of the applicants is that they are similarly placed as the SSCWOs who were considered by the Special No 5 SB for grant of PC. Thus, they too should have been considered Sep2020 and the subsequent directions of the Apex Court in the case of Nitisha (supra). The applicants have raised the following issues for seeking special consideration.\n\n[...] Thus, while gender discrimination of not granting PC to SSCWOs has been stopped, the additional directions in the case of Nitisha (supra) pertain mainly to the conduct of \u00b7the Special No 5 SB.\n\n[...] The Apex Court in their judgement dated 25.03.2021 in the case of Nitisha(supra), fromPara 5to8have examined the steps taken for implementing the decision in Babita Puniya, and from Para9 to33haveexaminedvariousArmyOrders/SpecialArmy Instructions/ policies pertaining to grant of PC."
+    },
+    {
+      "citation": null,
+      "case_no": null,
+      "case_name": "Lt Cdr Annie Nagaraja vs. Union of India",
+      "cites_paragraph": "SSCWOs commencing early 90s and were denied the right of consideration for grant of PC. This gender discrimination in the n s based on the Hon'ble Delhi High Court judgement dated 17.03.2010 and the Apex court judgement dated 17.02.2020, both in the case of Babita Puniya (supra); and based on the Hon'ble Delhi High Court judgement dated 04.09.2015 and the Apex court judgement dated 17.03.2020, both in the case of Lt Cdr Annie Nagaraja. Though SSCWOs of IAF were considered for grant of PC in 2010 itself, it was only from 2020 that SSCWOs of Indian Army and Navy became eligible for consideration for grant of PC.\n\n[...] The issue of gender discrimination in the armed forces of not granting PC to SSCWOs has been finally addressed through judicial intervention by the orders of Hon'ble Delhi High Court and the Supreme Court in the case of Babita Puniya, Lt Cdr Annie Nagaraja and Nitisha. The Army conducted a Special No 5 SB to consider those SSCWOs who became eligible for grant of PC based on the judgement of Babita Puniya, and a subsequent review based on the directions in the case of Nitisha. There and after, all SSCOs were required to considered based on a common consideration and merit list as per the policies in vogue. The Army is already in the process of examining the issues related to the induction and employment of women in the Army. As the process as just began, the Army must review and further strengthen na na b sd ag organisation."
+    }
+  ],
+  "LAWYER_PETITIONER": [
+    "S S Pandey"
+  ],
+  "LAWYER_RESPONDENT": [
+    "Karan Singh Bhati",
+    "Neeraj",
+    "Arvind Patel",
+    "V Pattabhi Ram",
+    "Kumar Gaurav",
+    "Anil Gautam",
+    "V. S. Mahndiyan",
+    "Barkha Babbar",
+    "Harish V Shankar",
+    "Prabodh Kumar",
+    "Satya Ranjan Swain",
+    "D K Sabat",
+    "Rajeev Kumar",
+    "Shyam Narayan"
+  ],
+  "NEUTRAL_CITATION": "2023 INSC 309",
+  "CASE_NUMBER": [
+    "OA 28/2022",
+    "MA 4443/2023"
+  ],
+  "DOCUMENT_TYPE": "ORDER",
+  "JUDGEMENT_DATE": "03-07-2024",
+  "ACTS": [
+    {
+      "act": "Armed Forces Tribunal Act, 2007",
+      "sections": [
+        "14"
+      ]
+    },
+    {
+      "act": "Indian Constitution",
+      "sections": [
+        "14",
+        "15(1)",
+        "16(1)",
+        "142"
+      ]
+    },
+    {
+      "act": "Army Act, 1950",
+      "sections": null
+    },
+    {
+      "act": "Pension Regulation of Army, 2008",
+      "sections": [
+        "34",
+        "164"
+      ]
+    },
+    {
+      "act": "Leave Rules for the Services, Vol I - Army",
+      "sections": [
+        "51",
+        "55"
+      ]
+    }
+  ],
+  "SUMMARY": "The petitioners, who are Short Service Commissioned Women Officers, sought the grant of Permanent Commission and consequential benefits after being denied the same by the Selection Board. The core dispute involved the legality of the selection process and the denial of Permanent Commission to the applicants. The Tribunal directed the respondents to grant Permanent Commission to specific officers based on merit and batch, while dismissing the remaining applications.",
+  "RESULT": "Dismissed"
+}

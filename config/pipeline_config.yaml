@@ -1,0 +1,80 @@
+# Legal Document ETL Pipeline Configuration
+
+# Removed remote backend (fully local)
+
+ocr:
+  # OCR engine settings
+  engine: "docling"
+  lang: ["en", "hi"]
+  use_angle_cls: true
+  det_db_thresh: 0.3
+  det_db_box_thresh: 0.5
+  confidence_threshold: 0.4
+
+chunking:
+  strategy: "recursive"           # "sentence" (legacy) or "recursive"
+  chunk_size: 1500                # characters per chunk
+  chunk_overlap: 200              # overlap between adjacent chunks
+  separators: ["\n\n", "\n", ". ", " "]
+
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  max_seq_length: 512
+  batch_size: 32
+  normalize_embeddings: true
+
+vectorstore:
+  persist_directory: "./chroma_db"
+  collection_name_prefix: "legal_doc_"
+  distance_function: "cosine"  # or "l2", "ip"
+
+retrieval:
+  strategy: "hybrid"          # "vector_only", "bm25_only", or "hybrid"
+  bm25:
+    k1: 1.5                   # BM25 term frequency saturation
+    b: 0.75                   # BM25 document length normalization
+    persist_directory: "./bm25_index"
+  fusion:
+    method: "rrf"             # Reciprocal Rank Fusion
+    rrf_k: 60                 # RRF constant (higher = less penalty for lower ranks)
+    vector_weight: 0.5        # Weight for vector results (0-1)
+    bm25_weight: 0.5          # Weight for BM25 results (0-1)
+    top_k: 10                 # Final number of chunks after fusion
+
+extraction:
+   # Self-healing settings
+   confidence_threshold: 0.7
+   max_retry_attempts: 3
+   max_parallel_workers: 4    # Cap on concurrent LLM extraction threads
+   prompt_templates:
+     COURT: "Extract the court name from this legal document text. Output ONLY the court name."
+     JUDGE: "Extract the judge name from this legal document text. Output ONLY the judge name."
+     PETITIONER: "Extract the petitioner name from this legal document text. Output ONLY the petitioner name."
+     RESPONDENT: "Extract the respondent name from this legal document text. Output ONLY the respondent name."
+     PRECEDENTS: "Extract legal precedents from this text."
+     LAWYER_PETITIONER: "Extract the petitioner's lawyer name from this text. Output ONLY the lawyer name."
+     LAWYER_RESPONDENT: "Extract the respondent's lawyer name from this text. Output ONLY the lawyer name."
+     NEUTRAL_CITATION: "Extract the neutral citation from this legal document. Output ONLY the citation."
+     CASE_NUMBER: "Extract the case number from this legal document. Output ONLY the case number."
+     JUDGEMENT_DATE: "Extract the judgement date from this legal document. Output ONLY the date in YYYY-MM-DD format."
+     ACTS: "Extract all acts/legislation referenced in this text."
+     SUMMARY: "Provide a concise summary of this legal case in 2-3 sentences."
+     RESULT: "Extract the final outcome/result of this case. Output ONLY the result."
+     TYPE: "Identify the type of case/document: STRICTLY either 'ORDER' or 'JUDGEMENT'. Output ONLY the type."
+     BENCH: "Extract the bench composition from this legal document. Output ONLY the bench."
+   use_llm_for_healing: true
+
+llm:
+   provider: "gemini_api"
+   model_name: "gemini-3.1-flash-lite"
+   temperature: 0.1
+   max_new_tokens: 200000
+   max_input_length: 200000
+
+pydantic:
+   strict: true
+   validate_assignment: true
+
+logging:
+  level: "INFO"
+  format: "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>"

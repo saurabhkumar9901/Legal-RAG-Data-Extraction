@@ -1,0 +1,69 @@
+{
+  "BENCH": "Division Bench",
+  "COURT": "High Court of Allahabad",
+  "JUDGE": [
+    "Ramesh Sinha",
+    "Ajit Kumar"
+  ],
+  "PETITIONER": [
+    "Narendra Giri Mahant Of Bade Hanuman Ji Temple"
+  ],
+  "RESPONDENT": [
+    "Union Of India and Ors.",
+    "Union Of India And Others"
+  ],
+  "PRECEDENTS": [
+    {
+      "citation": "1993 SCC 555",
+      "case_no": null,
+      "case_name": "Chief Executive Officer v. Surendra Kumar Vakil and Others",
+      "cites_paragraph": "49. The Apex Court in the case of Chief Executive Officer v. Surendra Kumar Vakil and Others (1993) SCC 555 has clearly held that even in respect of private land of which civilian could be a grantee or a lessee any construction can be carried out only with prior sanction of the competent authority and if no such sanction has been obtained, such authority is well within its right not only to question the same but order for removal /demolition and if occupier does not demolish such constructions voluntarily, the authority can get that demolished at the cost of the occupant."
+    }
+  ],
+  "LAWYER_PETITIONER": [
+    "Nisheeth Yadav",
+    "C.B. Yadav"
+  ],
+  "LAWYER_RESPONDENT": [
+    "Pramod Kumar Singh",
+    "Prashant Mathur",
+    "Satish Kumar Rai",
+    "Vinod Kumar Shukla",
+    "A.S.G.I.",
+    "Ajay Singh"
+  ],
+  "NEUTRAL_CITATION": null,
+  "CASE_NUMBER": [
+    "WRIT - C No. - 65211 of 2009"
+  ],
+  "DOCUMENT_TYPE": "JUDGEMENT",
+  "JUDGEMENT_DATE": "19-12-2019",
+  "ACTS": [
+    {
+      "act": "Cantonments Act, 2006",
+      "sections": [
+        "233",
+        "235",
+        "238",
+        "242",
+        "243",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "250",
+        "178-A",
+        "179"
+      ]
+    },
+    {
+      "act": "Indian Works of Defence Act, 1903",
+      "sections": [
+        "3"
+      ]
+    }
+  ],
+  "SUMMARY": "The petitioner challenged a notice issued by the Defence Estate Officer directing the removal of alleged unauthorized constructions around the Hanuman Temple. The core dispute involved determining whether the constructions were on Defence land and if they were carried out without the required sanction. The court held that the constructions were illegal for want of proper sanction and directed the petitioner to remove all structures beyond the permitted 4335 sq. ft. area.",
+  "RESULT": "Disposed"
+}
